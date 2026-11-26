@@ -8,7 +8,7 @@ Developed as part of an **EPICS (Engineering Projects in Community Service)** pr
 
 ## 🌐 Live Demo
 
-- **Live Website:** [Visit SATARK]((https://satark-xi.vercel.app/))
+- **Live Website:** [SATARK — Live Demo](https://satark-xi.vercel.app/)
 ---
 
 ## ✨ Features
