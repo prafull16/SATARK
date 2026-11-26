@@ -1,49 +1,26 @@
 # SATARK — Smart Alert and Threat Awareness for Response and Knowledge
 
-Multi-page frontend prototype for **SATARK**, an integrated lightning and flood alert, interactive risk mapping, bilingual official safety-guidance, and government-portal-style **SATARK Sahayak** assistant platform (built for EPICS project review).
+**SATARK** is a multi-page frontend prototype designed to improve disaster awareness, preparedness, and response through lightning and flood alerts, interactive risk mapping, bilingual safety guidelines, and an AI-powered safety assistant.
 
-## Quick Start
+Developed as part of an **EPICS (Engineering Projects in Community Service)** project review, SATARK aims to make disaster-related information more accessible, understandable, and actionable for users.
 
-```bash
-npm install
-npm run dev
-```
+---
 
-Production build & preview:
+## 🌐 Live Demo
 
-```bash
-npm run build
-npm run preview
-```
+- **Live Website:** [Visit SATARK](YOUR_VERCEL_URL_HERE)
+- **GitHub Repository:** [View Source Code](YOUR_GITHUB_REPOSITORY_URL_HERE)
 
-## Deploy to Vercel (via GitHub)
+---
 
-1. Upload the project files to a new GitHub repository (excluding `node_modules/` and `dist/`).
-2. Go to [Vercel](https://vercel.com/new) and import that GitHub repository.
-3. Vercel automatically detects **Vite** from `vercel.json`:
-   - **Build Command:** `npm run build`
-   - **Output Directory:** `dist`
-   - **SPA Routing:** `vercel.json` rewrites all routes (`/alerts`, `/map`, `/assistant`, etc.) to `/index.html` so direct links and refreshes work cleanly.
-4. Click **Deploy**.
+## ✨ Features
 
-## Multi-Page Routes
-
-- `/` — **Home**: Hero section, animated platform stats, 4 key feature summary cards with *Learn more* links, floating Location Status card, and latest 3 active alerts preview
-- `/alerts` — **Live Alerts**: GPS location detection modal, hazard/severity filters, alert cards grid, detail modal with TTS *Listen*, *Simulate Emergency Alert* push toast, and full-screen RED emergency overlay
-- `/map` — **Interactive Risk Map**: Full-width Leaflet map around Bhopal with pulsing user GPS marker, lightning circle overlays, flood polygon overlays, layer toggles, legend, and hover-synced side panel
-- `/guidelines` — **Safety Guidelines**: Lightning & Flood safety tabs, Before / During / After sub-tabs, official NDMA/IMD badge, search, and English/Hindi audio playback
-- `/assistant` — **SATARK Sahayak (AI Assistant)**: Full-page government-style two-column safety helpdesk with clickable FAQs, assistant pipeline overview, quick emergency contacts, voice I/O, and official-first structured answers
-- `/how-it-works` — **How It Works**: 7-step operational flow, interactive 4-layer Flutter/Firebase architecture diagram, 9 platform capability cards, and planned technology stack
-- `/security` — **Security & Roadmap**: Data security, location privacy, AI reliability, alert integrity, and 7-phase Future Enhancements roadmap
-- `/contacts` — **Emergency Helplines**: 6 verified national and Madhya Pradesh helplines with click-to-call actions
-- `/about` — **About**: EPICS project summary, problem vs. solution comparison, team cards, and safety disclaimer
-- `*` — **404 Page**: Friendly bilingual recovery page
-
-## Project Structure
-
-- `src/pages/` — Dedicated route pages (`HomePage`, `AlertsPage`, `MapPage`, `GuidelinesPage`, `AssistantPage`, `HowItWorksPage`, `SecurityPage`, `ContactsPage`, `AboutPage`, `NotFoundPage`)
-- `src/components/` — Shared layout and feature components (`Navbar`, `PageBanner`, `Footer`, `HeroSection`, `LiveAlertsSection`, `AlertCard`, `SeverityBadge`, `AlertModal`, `EmergencyDemoOverlays`, `MapView`, `GuidelinesSection`, `GuidelineAccordion`, `HowItWorksSection`, `ContactCard`, `SectionHeader`)
-- `src/components/chatbot/` — Government-style **SATARK Sahayak** components (`SatarkSahayakChat`, `SahayakBubble`, `FloatingSahayakLauncher`)
-- `src/data/` — Realistic Bhopal / Madhya Pradesh mock datasets (`alerts.js`, `guidelines.js`, `chatbotQA.js`, `contacts.js`)
-- `src/localization/` — Complete bilingual dictionaries (`en.js`, `hi.js`) persisted across routes
-- `src/utils/` — Distance, countdown, severity metadata, and Web Speech TTS helpers (`formatters.js`)
+- **Real-Time Alert Interface** — Location-based lightning and flood alert interface with hazard severity indicators and alert details.
+- **Interactive Risk Map** — Leaflet-powered map featuring lightning zones, flood-risk overlays, location markers, and layer controls.
+- **Bilingual Safety Guidelines** — Safety information in English and Hindi with Before, During, and After sections.
+- **SATARK Sahayak** — Interactive safety assistant with FAQs, voice interaction, emergency information, and structured safety responses.
+- **Emergency Helplines** — Quick access to national and Madhya Pradesh emergency contact numbers with click-to-call functionality.
+- **Emergency Alert Simulation** — Demonstration of emergency notifications, warning toasts, and emergency overlays.
+- **Responsive Interface** — Designed to provide a user-friendly experience across different screen sizes.
+- **Language Support** — English and Hindi localization across the platform.
+-
